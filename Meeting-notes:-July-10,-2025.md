@@ -1,5 +1,3 @@
-# Meeting on July 10, 2025
-
 ## Agenda
 
 [5 mins] Tobin’s Regular Section: What happened in AI / agent IAM this week?
