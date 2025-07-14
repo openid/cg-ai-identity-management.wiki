@@ -2,7 +2,7 @@
 
 Welcome to the wiki of the AI Identity Management (AIIM) Community Group of the OpenID Foundation!
 
-## Meeting Notes
+## Meeting notes
 
 
 ## Documents under discussion
