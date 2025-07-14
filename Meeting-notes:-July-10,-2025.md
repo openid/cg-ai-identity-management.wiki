@@ -1,10 +1,10 @@
 ## Agenda
 
-- [5 mins] Tobin’s Regular Section: What happened in AI / agent IAM this week?
-- [5 mins] Tobin to introduce white paper and ask for feedback in the next meeting.
-- [15 mins structure setting] Who should we have as speakers in future meetings (provide a suggestions doc)?
-- [10 mins] Who is the audience for this CG?
-- [15 mins] Jeff to lead a taxonomy discussion
+* [5 mins] Tobin’s Regular Section: What happened in AI / agent IAM this week?
+* [5 mins] Tobin to introduce white paper and ask for feedback in the next meeting.
+* [15 mins structure setting] Who should we have as speakers in future meetings (provide a suggestions doc)?
+* [10 mins] Who is the audience for this CG?
+* [15 mins] Jeff to lead a taxonomy discussion
 
 ## Attendees
 
