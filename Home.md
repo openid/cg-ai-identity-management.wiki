@@ -9,3 +9,6 @@ Welcome to the wiki of the AI Identity Management (AIIM) Community Group of the 
 
 ## Documents under discussion
 
+- Tobin's [OIDF Authentic AI Whitepaper](http://docs.google.com/document/d/1AY7dJlD6mP80y7vDfdknxJT65g9nDQ68vA8Jj9I734c/edit?usp=sharing)
+- Ayesha’s Agent Identity discussion [IAM need for Agentic AI - Brainstorming](https://docs.google.com/document/d/1PhWC4KRO00kOPUW113ldG06Vii5dZjW3ljiV1tA0GCc/edit?usp=sharing)
+
