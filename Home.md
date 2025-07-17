@@ -12,3 +12,9 @@ Welcome to the wiki of the AI Identity Management (AIIM) Community Group of the 
 - Tobin's [OIDF Authentic AI Whitepaper](http://docs.google.com/document/d/1AY7dJlD6mP80y7vDfdknxJT65g9nDQ68vA8Jj9I734c/edit?usp=sharing)
 - Ayesha’s Agent Identity discussion [IAM need for Agentic AI - Brainstorming](https://docs.google.com/document/d/1PhWC4KRO00kOPUW113ldG06Vii5dZjW3ljiV1tA0GCc/edit?usp=sharing)
 
+## Other communities identified working on the topic
+
+- OWASP guidance:  https://genai.owasp.org/resource/multi-agentic-system-threat-modeling-guide-v1-0/
+- CISCO initiative https://docs.agntcy.org/
+- Kantara is working on recommendations for agent delegations that should be kept in sync with this work to the greatest extent possible. Input to those recomendations is also encouraged. https://docs.google.com/document/d/1Ih38iKetyOzDZr1u6o6RL6NI18wK64Ne/edit?usp=sharing&ouid=109794657323597753486&rtpof=true&sd=true
+
