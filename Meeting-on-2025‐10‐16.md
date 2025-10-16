@@ -79,8 +79,12 @@ Tobin updates:
 
 OIDF workshop Monday 10/20. It is hybrid, and free. Can come in person to CISCO offices or attend online. [https://openid.net/registration-open-for-openid-foundation-hybrid-workshop-at-cisco-on-mon-20th-october-2025/](https://openid.net/registration-open-for-openid-foundation-hybrid-workshop-at-cisco-on-mon-20th-october-2025/)
 
-* DCP WG meeting invites are in notes to DCP WG email thread. 1pre-IIW DCP meeting:  [https://dcpwg-iiw-20oct25.eventbrite.co.uk/](https://dcpwg-iiw-20oct25.eventbrite.co.uk/)   
-* Post-IIW DCP Friday: [https://dcpwg\_iiw\_24oct25.eventbrite.co.uk/](https://dcpwg_iiw_24oct25.eventbrite.co.uk/) 
+DCP WG meeting invites are in notes to DCP WG email thread. 
+
+* 10/20 Morning pre-IIW DCP meeting:  [https://dcpwg-iiw-20oct25.eventbrite.co.uk/](https://dcpwg-iiw-20oct25.eventbrite.co.uk/)   
+* Post-IIW DCP Friday 10/24: [https://dcpwg\_iiw\_24oct25.eventbrite.co.uk/](https://dcpwg_iiw_24oct25.eventbrite.co.uk/) 
+
+For WG meetings in person the Contribution agreement applies if you plan to make comments, since it is an official WG meeting called for that purpose. But you can also observe and not make comments, at Cochair notice/approval which is (in my observation) not an issue. 
 
 **Great coverage on the AIIM CG Whitepaper since announcement on Oct 7th.**   
 Big thanks to Serj @ OIDF for her PR work & coordination with Tobin for follow-up interviews and podcasts, etc. 
