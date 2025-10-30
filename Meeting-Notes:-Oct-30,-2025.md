@@ -1,4 +1,5 @@
 ### Four MCP Use Cases
+![MCP Use Cases Infographic (1)](https://github.com/user-attachments/assets/62cbd2c7-c6d2-4d4c-8ddc-c44c329e9254)
 
 * (Atul) IIW updates:  
   * Atul’s MCP talk  
