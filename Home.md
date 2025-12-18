@@ -18,9 +18,35 @@ Welcome to the wiki of the AI Identity Management (AIIM) Community Group of the 
 * [Meeting on July 10th, 2025](https://github.com/openid/cg-ai-identity-management/wiki/20250710-%E2%80%90-Meeting-notes:-July-10,-2025)
 * [Meeting on July 2nd, 2025](https://github.com/openid/cg-ai-identity-management/wiki/20250702-%E2%80%90Meeting-notes:-July-2,-2025)
 
+## Published documents
+
+- [OpenID Identity Management for Agentic AI ](https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf)
+
+## Sub-groups of OpenID AIIM
+The OpenID AIIM community group is composed of 3 sub-groups:
+
+| Name | Description | Objectives | Roadmap | Co-chair | Charter | Mailing list |
+|---|---|---|---|---|---|---|
+| Taxonomy | To establish and maintain a consistent taxonomy of terms at the intersection of AI and Identity Management, facilitating clear communication and interoperability across the AI and Identity communities | 1. Create a standardized glossary of terms related to AI Identity Management; 2. Map existing definitions from recognized standards bodies and working groups; 3.Facilitate consensus on term definitions within the community; 4.Maintain and evaluate the taxonomy as the field develops | [2026H1] Dictionary of terms | Jeff Lombardo | [link](https://docs.google.com/document/d/1v-yIsCPebb1zbMhvydpLXkWZJawft4jPp28ncSyC7PM/edit?tab=t.0#heading=h.mk982uwtp0z3) | openid-aiim-taxonomy@ |
+| Use-cases | To establish and maintain reference stories, personas, and flows describing identity oriented actions and exchanges within AI architecture, their pre-requisites, outcomes, and obligations | TBD | TBD | TBD | TBD | openid-aiim-usecases@ |
+| Threat modelling | To predicts and catalogs potential attacks on AI identity workflows, such as unauthorized delegation or agent impersonation, to prevent security pitfalls. The threat catalogue may become a whitepaper or contribute to initiatives like safe-mcp and OIDF working groups. The subgroup may also develop a non-normative threat modeling methodology based on its threat catalog and findings to guide consistent risk assessment across AI identity workflows | 1. Create a collaborative space to identify threats to AI identity workflows, including LLMs and agent interactions; 2. Develop threat classes documenting attack vectors and mitigations; 3. Transform the threat classes into a whitepaper and explore evolving it into a non-normative OIDF Threat Modeling Methodology; 4. Share findings with aligned groups (e.g., safe-mcp, OIDF); 5.Monitor evolving AI threats and regulations, adjusting priorities as needed; 6.Standardize threat-related terminology for clarity | TBD | Sarah Cecchetti | [link](https://docs.google.com/document/d/1ddrtbRqckKsGTdk7xxfasx9kWNOydwuJDuFUDTa97jU/edit?tab=t.0) | [openid-aiim-threatmodel@](https://lists.openid.net/mailman/listinfo/openid-aiim-threatmodel) |
+
+To join a sub-group:
+1. Ensure you have sign the [participation agreement of the OpenID Foundation AIIM community group](https://openid.net/cg/artificial-intelligence-identity-management-community-group/)
+2. Express your interest on the dedicated mailing list by presenting yourself and your personal objectives there
+3. Join the mailing list for up to date information and discussion
+4. Join the meeting every 2 weeks
+
+> Note: The meeting occurs at 12 PM EST/ 9 AM PT the weeks the General AIIM meeting is set for the APAC friendly time slot (7 PM EST / 4 PM PT)
+
+| Sub-group | Link |
+|---|---|
+| Taxonomy | TBD |
+| Use cases | TBD |
+| Threat modelling | [Zoom link](https://zoom.us/j/93381418785?pwd=xk6WI6YOba55LYrjO7UUzTdDKid7YN.1) |
+
 ## Documents under discussion
 
-- Tobin's [OIDF Authentic AI Whitepaper](http://docs.google.com/document/d/1AY7dJlD6mP80y7vDfdknxJT65g9nDQ68vA8Jj9I734c/edit?usp=sharing)
 - Ayesha’s Agent Identity discussion [IAM need for Agentic AI - Brainstorming](https://docs.google.com/document/d/1PhWC4KRO00kOPUW113ldG06Vii5dZjW3ljiV1tA0GCc/edit?usp=sharing)
 
 ## Other communities identified working on the topic
