@@ -63,7 +63,9 @@ Workload Identity Federation announcement from Anthropic:
   * (Govindaraj) Transaction Tokens are interesting. Where do we stand on that?   
     * (Sean) It should be a part of the interop event. People are using short-lived tokens, but using TraTs is a good idea because it works. It should happen behind the gateways.  
   * (Gail) In conversations with Ralph Bragg at Raidiam… The big buyer organizations in this space like FIs and Healthcare…they have  dependencies across domains, will be able to pressure the suppliers. This timing of the interop (in Dec) is really good in that respect. This will ensure that their IDPs and CSPs are engaging. The CSPs are key to this puzzle. This is a topic and roadmap George, Karl, and Gail discussed at IIW and then raised at the OIDF Board last Thursday. We should shoot for the medium term in the interop event scope, and bring stakeholders onboard now to shoot for it. 
-* [picture placeholder]()
+* [picture placeholder](
+<img width="2048" height="1151" alt="openid-strategic-roadmap" src="https://github.com/user-attachments/assets/b5ee0c9d-b422-4406-9768-4a4ce9f2fa41" />
+)
 
 * (Gail) The other conversation that Karl and I were having, consent model, delegated authority framework, etc. are going to be important.We need to incubate the R\&D items and futurespecs we know we will need for 12-36 mo out at the same time.  
   * (Gail in notes). The Bank of international settlements Project Aparta is concluding now, and it leveraged FAPI and OpenID Federation… so we can leverage that for playbook that not only builds on known best practice and then layers on AI context.  
