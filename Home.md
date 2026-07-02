@@ -3,6 +3,7 @@
 Welcome to the wiki of the AI Identity Management (AIIM) Community Group of the OpenID Foundation!
 
 ## Meeting notes
+* [Meeting on July 2nd, 2026](https://github.com/openid/cg-ai-identity-management/wiki/CG-Meeting-2026%E2%80%9007-02)
 * [Meeting on May 21st, 2026](https://github.com/openid/cg-ai-identity-management/wiki/CG-Meeting-2026%E2%80%9005-21)
 * [Meeting on May 7th, 2026](https://github.com/openid/cg-ai-identity-management/wiki/CG-Meeting-2026%E2%80%9005-07)
 * [Meeting on February 26th, 2026](https://github.com/openid/cg-ai-identity-management/wiki/CG-Meeting-2026%E2%80%9002%E2%80%9026)
