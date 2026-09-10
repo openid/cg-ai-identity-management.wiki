@@ -50,7 +50,7 @@ Alex: Can we have an example
 
 ![image](https://github.com/user-attachments/assets/76e401e4-bccc-46b5-b0c7-1f66312e9f60)
 
-	Dick: the person server has visibility on everything done under the mission
+Dick: the person server has visibility on everything done under the mission
 
 Alex: Where would check where the person has access the resource  
 	Dick: there are PEP everywhere 
