@@ -29,7 +29,7 @@
 * (Jeff) Draft for [AI Agent Authorization and Authentication](https://datatracker.ietf.org/doc/draft-klrc-aiagent-auth/) has been adopted by WIMSE  
   * Please review the draft
 
-### AAuth update
+### [AAuth](https://dickhardt.github.io/AAuth/draft-hardt-oauth-aauth-protocol.html) update
 
 * A number of decisions have to be made at run-time: Resource discovery, operations, context, resource consumption  
 * OAuth 2 does not fit:   
